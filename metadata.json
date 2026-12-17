@@ -1,0 +1,6 @@
+{
+  "name": "QR Studio",
+  "description": "Pembuat dan editor desain QR code modern untuk teks dan tautan dengan gaya minimalis, bentuk unik yang mudah dipindai, serta ruang logo di bagian tengah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
